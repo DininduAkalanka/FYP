@@ -1,0 +1,8 @@
+ultralytics
+numpy
+pandas
+pyarrow
+scikit-learn
+opencv-python
+matplotlib
+jupyter

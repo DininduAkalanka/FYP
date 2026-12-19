@@ -1,0 +1,1 @@
+One note per meeting, named by date, e.g. 2026-10-06_meeting.md. Write what was agreed and what to do next.

@@ -1,0 +1,1 @@
+YOUR CODE PROJECT. This is the 'research/' folder from the guide (Appendix A.1). Make this folder the Git repository.

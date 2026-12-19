@@ -1,0 +1,1 @@
+d_det.txt (images for training detectors), d_sel.txt (held-out images for labels and the selector), groups.csv (image to video sequence). Also keep a copy of visdrone_ddet.yaml here so the Colab copy step works.

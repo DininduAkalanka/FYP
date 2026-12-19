@@ -1,0 +1,1 @@
+visdrone_ddet.yaml (dataset file for training on D_det) and decisions_log.md (every fixed choice, with date).

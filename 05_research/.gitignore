@@ -1,0 +1,13 @@
+# big files stay out of Git (keep them on Google Drive)
+data/
+models/
+cache/
+runs/
+*.pt
+*.zip
+*.parquet
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/

@@ -1,0 +1,1 @@
+Your weekly logbook: what you did, problems, GPU type and training time for each model. You will need this for the thesis.

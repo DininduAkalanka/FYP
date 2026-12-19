@@ -1,0 +1,26 @@
+# Virtual environments and Python debris
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Research datasets, training runs, and model artifacts
+**/data/
+**/models/
+**/cache/
+**/runs/
+*.pt
+*.pth
+*.onnx
+*.zip
+*.parquet
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Literature PDFs are committed only when explicitly selected.

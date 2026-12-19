@@ -1,0 +1,1 @@
+Latency measurements. ALL made on the laptop, never on Colab. Note the laptop CPU/GPU in the file.
