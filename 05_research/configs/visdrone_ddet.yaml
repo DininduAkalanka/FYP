@@ -1,0 +1,20 @@
+# VisDrone2019-DET leak-free training config (D_det vs val)
+# Paths are relative to `path` below. On Colab, copy splits/*.txt into /content/data/
+# and set path: /content/data (with YOLO-format labels in each split's `labels/` folder).
+
+path: ../data
+train: ../splits/d_det.txt
+val: ../splits/val.txt
+test: ../splits/test_dev.txt
+
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

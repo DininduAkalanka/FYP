@@ -1,0 +1,21 @@
+# Google Colab config for VisDrone2019-DET (leak-free D_det vs val)
+# Upload this file to: MyDrive/research/configs/visdrone_ddet_colab.yaml
+# When copied to /content/data/, d_det.txt entries (./VisDrone2019-DET-train/images/...)
+# resolve directly under path: /content/data.
+
+path: /content/data
+train: d_det.txt
+val: val.txt
+test: test_dev.txt
+
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor

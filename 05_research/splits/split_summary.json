@@ -1,0 +1,133 @@
+{
+  "seed": 0,
+  "target_ddet_fraction": 0.75,
+  "shared_train_val_prefixes_count": 24,
+  "shared_train_val_prefixes": [
+    "0000072",
+    "0000076",
+    "0000165",
+    "0000166",
+    "0000196",
+    "0000199",
+    "0000220",
+    "0000223",
+    "0000237",
+    "0000256",
+    "0000263",
+    "0000273",
+    "0000290",
+    "0000293",
+    "0000300",
+    "0000303",
+    "0000308",
+    "0000313",
+    "0000315",
+    "0000323",
+    "0000342",
+    "0000345",
+    "0000348",
+    "0000358"
+  ],
+  "forced_train_images_to_dsel": 297,
+  "val_images_in_shared_prefixes": 28,
+  "counts": {
+    "d_det": {
+      "images": 4875,
+      "sequences": 147,
+      "frac_of_train": 0.7534
+    },
+    "d_sel": {
+      "images": 1596,
+      "sequences": 61,
+      "frac_of_train": 0.2466
+    },
+    "val": {
+      "images": 548,
+      "sequences": 76
+    },
+    "test_dev": {
+      "images": 1610,
+      "sequences": 61
+    }
+  },
+  "overlap_checks": {
+    "d_det_vs_d_sel_sequences": 0,
+    "d_det_vs_val_sequences": 0,
+    "d_det_vs_test_dev_sequences": 0,
+    "d_sel_vs_test_dev_sequences": 0,
+    "val_vs_test_dev_sequences": 0,
+    "d_sel_vs_val_sequences_note": 24
+  },
+  "class_distribution": {
+    "pedestrian": {
+      "d_det": 57892,
+      "d_det_pct": 22.98,
+      "d_sel": 21445,
+      "d_sel_pct": 23.51,
+      "val": 8844
+    },
+    "people": {
+      "d_det": 19521,
+      "d_det_pct": 7.75,
+      "d_sel": 7538,
+      "d_sel_pct": 8.26,
+      "val": 5125
+    },
+    "bicycle": {
+      "d_det": 8226,
+      "d_det_pct": 3.26,
+      "d_sel": 2254,
+      "d_sel_pct": 2.47,
+      "val": 1287
+    },
+    "car": {
+      "d_det": 110385,
+      "d_det_pct": 43.81,
+      "d_sel": 34482,
+      "d_sel_pct": 37.8,
+      "val": 14064
+    },
+    "van": {
+      "d_det": 17187,
+      "d_det_pct": 6.82,
+      "d_sel": 7769,
+      "d_sel_pct": 8.52,
+      "val": 1975
+    },
+    "truck": {
+      "d_det": 9945,
+      "d_det_pct": 3.95,
+      "d_sel": 2930,
+      "d_sel_pct": 3.21,
+      "val": 750
+    },
+    "tricycle": {
+      "d_det": 2690,
+      "d_det_pct": 1.07,
+      "d_sel": 2122,
+      "d_sel_pct": 2.33,
+      "val": 1045
+    },
+    "awning-tricycle": {
+      "d_det": 1623,
+      "d_det_pct": 0.64,
+      "d_sel": 1623,
+      "d_sel_pct": 1.78,
+      "val": 532
+    },
+    "bus": {
+      "d_det": 3620,
+      "d_det_pct": 1.44,
+      "d_sel": 2306,
+      "d_sel_pct": 2.53,
+      "val": 251
+    },
+    "motor": {
+      "d_det": 20882,
+      "d_det_pct": 8.29,
+      "d_sel": 8765,
+      "d_sel_pct": 9.61,
+      "val": 4886
+    }
+  }
+}
